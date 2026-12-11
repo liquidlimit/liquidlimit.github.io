@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquid Limit: das Partyspiel mit Waage</title>
+<meta name="description" content="Eine Bluetooth-Waage misst, wie viel ihr trinkt, und 15 Spiele machen daraus einen Abend, an dem keiner schummeln kann. Für Android, bald im Play Store.">
+<meta name="theme-color" content="#fdf4e3">
+<link rel="icon" href="assets/icon.webp">
+<link rel="alternate" hreflang="de" href="https://liquidlimit.github.io/">
+<link rel="alternate" hreflang="en" href="https://liquidlimit.github.io/en/">
+<link rel="preload" href="assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<meta property="og:title" content="Liquid Limit: das Partyspiel mit Waage">
+<meta property="og:description" content="Die Waage ist der Schiedsrichter. 15 Spiele für einen Abend mit Freunden.">
+<meta property="og:image" content="https://liquidlimit.github.io/assets/icon.webp">
+</head>
+<body>
+<div class="decos" aria-hidden="true"><div class="deco deco-vanilla"></div><div class="deco deco-mint"></div></div>
+
+<header class="topbar">
+  <a class="brand" href="./"><img src="assets/icon.webp" alt="" width="40" height="40">Liquid Limit</a>
+  <nav aria-label="Seiten">
+    <a class="hide-sm" href="#spiele">Spiele</a>
+    <a class="hide-sm" href="#hilfe">Waagen und Hilfe</a>
+    <span class="lang" role="group" aria-label="Sprache"><span aria-current="true">DE</span><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a></span>
+  </nav>
+</header>
+
+<main>
+<div class="evening">
+  <section class="invite" aria-labelledby="titel">
+    <h1 id="titel" class="wordmark">Liquid<br>Limit</h1>
+    <p class="lead">Eine Bluetooth-Waage misst, wie viel ihr wirklich trinkt. <strong>15 Spiele</strong> machen daraus einen Abend, an dem keiner schummeln kann.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/JanOlfs/liquid-limit-releases/releases/download/apk-test/liquid-limit-test.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        Test-App holen
+      </a>
+      <span class="pill">Bald im Play Store</span>
+    </div>
+    <p class="fine">Für Android. Beim Installieren fragt das Handy, ob es Apps aus dieser Quelle erlauben soll. Eine iPhone-Version folgt später.</p>
+  </section>
+
+  <ol class="timeline" aria-label="Ein Abend mit Liquid Limit">
+    <li class="scene" style="--c: var(--sun)">
+      <span class="time">20:00</span>
+      <div class="scene-body">
+        <div>
+          <h2>Die Waage kommt auf den Tisch</h2>
+          <p>Eine Bluetooth-Waage neben dem Handy, mehr braucht ihr nicht. Die App findet sie von selbst und merkt sie sich fürs nächste Mal.</p>
+          <p>Getrunken wird, was ihr mögt. Wasser zählt genauso.</p>
+        </div>
+        <svg class="scale-art" viewBox="0 0 240 260" role="img" aria-labelledby="waage-titel">
+          <title id="waage-titel">Wasserglas auf einer Bluetooth-Waage, die Anzeige zeigt 312 Gramm</title>
+          <path d="M78 34 L162 34 L150 168 Q149 178 139 178 L101 178 Q91 178 90 168 Z" fill="#fff"/>
+          <path d="M85 92 L155 92 L150 168 Q149 174 140 174 L100 174 Q91 174 90 168 Z" fill="#bfe9ff"/>
+          <path d="M85 92 Q102 84 120 92 T155 92" fill="none" stroke="#241f2e" stroke-width="4" stroke-linecap="round"/>
+          <path d="M78 34 L162 34 L150 168 Q149 178 139 178 L101 178 Q91 178 90 168 Z" fill="none" stroke="#241f2e" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="108" cy="128" r="5" fill="#fff" stroke="#241f2e" stroke-width="3"/>
+          <circle cx="128" cy="150" r="3.5" fill="#fff" stroke="#241f2e" stroke-width="2.5"/>
+          <path d="M98 50 L95 80" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+          <rect x="22" y="186" width="196" height="58" rx="16" fill="#241f2e"/>
+          <rect x="22" y="180" width="196" height="58" rx="16" fill="#17c3a7" stroke="#241f2e" stroke-width="5"/>
+          <rect x="44" y="176" width="152" height="12" rx="6" fill="#fff" stroke="#241f2e" stroke-width="4"/>
+          <rect x="68" y="198" width="104" height="30" rx="8" fill="#241f2e"/>
+          <text x="120" y="222" text-anchor="middle" font-family="'Baloo 2', sans-serif" font-weight="800" font-size="23" fill="#c9f2e9">312 g</text>
+          <circle cx="194" cy="213" r="6" fill="#ffc531" stroke="#241f2e" stroke-width="3"/>
+        </svg>
+      </div>
+    </li>
+
+    <li class="scene" style="--c: var(--turquoise)">
+      <span class="time">20:05</span>
+      <div class="scene-body">
+        <div>
+          <h2>Alle tragen sich ein</h2>
+          <p>Name und Farbe, fertig. Für Teamspiele lost die App die Teams aus, und die Statistik merkt sich jeden für den nächsten Abend.</p>
+        </div>
+        <div class="phone" style="--tilt: -2deg"><img src="assets/shots/spieler.png" alt="Spielerliste der App mit sieben aktiven und zwei inaktiven Spielern" loading="lazy" width="390" height="844"></div>
+      </div>
+    </li>
+
+    <li class="scene" style="--c: var(--coral)">
+      <span class="time">20:15</span>
+      <div class="scene-body">
+        <div>
+          <h2>Das erste Spiel: Tauziehen</h2>
+          <p>Wer dran ist, stellt das Glas auf die Waage, trinkt und stellt es zurück. Die Waage rechnet nach, die App wertet aus. Keine Diskussion, kein Schätzen.</p>
+          <ol class="steps" aria-label="Ein Zug">
+            <li><span aria-hidden="true">1</span>Einwiegen</li>
+            <li><span aria-hidden="true">2</span>Trinken</li>
+            <li><span aria-hidden="true">3</span>Freimachen</li>
+          </ol>
+        </div>
+        <div class="phone"><img src="assets/shots/spiel.png" alt="Laufendes Tauziehen: Ben hat 37 getrunken, 3 Punkte für Team 2" loading="lazy" width="390" height="844"></div>
+      </div>
+    </li>
+
+    <li class="scene on-dark" style="--c: var(--purple)">
+      <span class="time">21:00</span>
+      <div class="scene-body">
+        <div>
+          <h2>Der Rest schaut am eigenen Handy zu</h2>
+          <p>Eröffnet einen Raum, und alle anderen sehen das Spiel live mit: in der App oder einfach im Browser, ohne etwas zu installieren. Der QR-Code des Gastgebers führt direkt hinein.</p>
+          <form class="watch" action="app/watch" method="get">
+            <label for="join">Raumcode eingeben und zuschauen</label>
+            <input id="join" name="join" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="4" pattern="[A-Za-z0-9]{4}" placeholder="ABCD" required>
+            <button class="btn" type="submit">Zuschauen</button>
+          </form>
+        </div>
+      </div>
+    </li>
+
+    <li class="scene" style="--c: var(--mint)">
+      <span class="time">23:30</span>
+      <div class="scene-body">
+        <div>
+          <h2>Siegerehrung</h2>
+          <p>Am Ende steht schwarz auf weiß, wer gewonnen hat. Mit dem Abend-Modus plant ihr mehrere Spiele vorab und kürt einen Gesamtsieger, die Statistik verrät, wer am genauesten trinkt.</p>
+        </div>
+        <div class="phone" style="--tilt: -2deg"><img src="assets/shots/sieger.png" alt="Tic Tac Toe gewonnen: Team 1 hat drei Kreuze in einer Reihe" loading="lazy" width="390" height="844"></div>
+      </div>
+    </li>
+  </ol>
+</div>
+
+<section id="spiele" class="band band-coral" aria-labelledby="spiele-titel">
+  <div class="section">
+    <div class="section-head">
+      <h2 id="spiele-titel">15 Spiele</h2>
+      <p>Allein gegen alle oder Team gegen Team. Jedes Spiel nutzt die Waage anders.</p>
+    </div>
+    <ul class="games">
+      <li class="game"><img src="assets/games/battle_royale_game_icon.webp" alt="" loading="lazy"><div><h3>Battle Royal</h3><p>Triff den Bereich, der jede Runde kleiner wird. Wer danebenliegt, fliegt.</p></div></li>
+      <li class="game"><img src="assets/games/ex.webp" alt="" loading="lazy"><div><h3>Ex!</h3><p>Wer sein Glas am schnellsten leert, gewinnt. Die Waage stoppt die Zeit.</p></div></li>
+      <li class="game"><img src="assets/games/tau.webp" alt="" loading="lazy"><div><h3>Tauziehen <span class="tag">Teams</span></h3><p>Trefft die Zielmenge. Jeder Fehler zieht das Seil zum Gegner.</p></div></li>
+      <li class="game"><img src="assets/games/bingo.webp" alt="" loading="lazy"><div><h3>Kreuz &amp; Quer</h3><p>Trink Zahlenbereiche und kreuze als Erster eine volle Reihe an.</p></div></li>
+      <li class="game"><img src="assets/games/treasure.webp" alt="" loading="lazy"><div><h3>Schatzsuche</h3><p>Finde die geheime Zahl. Die App sagt nur: drüber oder drunter.</p></div></li>
+      <li class="game"><img src="assets/games/airplane.webp" alt="" loading="lazy"><div><h3>Sanfte Landung <span class="tag">Teams</span></h3><p>Jeder Schluck muss kleiner sein als der davor, bis ihr sicher landet.</p></div></li>
+      <li class="game"><img src="assets/games/connect4.webp" alt="" loading="lazy"><div><h3>Volle Reihe <span class="tag">Teams</span></h3><p>Die Menge bestimmt die Spalte. Vier in einer Reihe gewinnen.</p></div></li>
+      <li class="game"><img src="assets/games/tictactoe.webp" alt="" loading="lazy"><div><h3>Tic Tac Toe <span class="tag">Teams</span></h3><p>Neun Felder, jedes ein Bereich. Erobert drei in einer Reihe.</p></div></li>
+      <li class="game"><img src="assets/games/speichern.webp" alt="" loading="lazy"><div><h3>Speichern</h3><p>Stufe für Stufe enger. Du entscheidest, wann du sicherst.</p></div></li>
+      <li class="game"><img src="assets/games/territory.webp" alt="" loading="lazy"><div><h3>Territory <span class="tag">Teams</span></h3><p>Erobert Bereiche und haltet sie gegen das andere Team.</p></div></li>
+      <li class="game"><img src="assets/games/darts.webp" alt="" loading="lazy"><div><h3>Darts</h3><p>Trink dich vom Startwert genau auf null. Dein Schluck ist dein Wurf.</p></div></li>
+      <li class="game"><img src="assets/games/race.webp" alt="" loading="lazy"><div><h3>Wettrennen</h3><p>Der Hase gegen das Faultier-Team. Wer näher am Ziel liegt, rückt vor.</p></div></li>
+      <li class="game"><img src="assets/games/sargnagel.webp" alt="" loading="lazy"><div><h3>Sargnagel</h3><p>Triffst du schlechter als dein Nachbar, bekommst du ein Brett für deinen Sarg.</p></div></li>
+      <li class="game"><img src="assets/games/fluessigpoker.webp" alt="" loading="lazy"><div><h3>Flüssigpoker <span class="tag">Teams</span></h3><p>Setzt verdeckt mit dem Glas. Wer mehr setzt, holt die Runde.</p></div></li>
+      <li class="game"><img src="assets/games/bombe.webp" alt="" loading="lazy"><div><h3>Bombe</h3><p>Irgendwo liegt eine geheime Grenze. Wer sie reißt, scheidet aus.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="hilfe" class="section help" aria-label="Waagen und Hilfe">
+  <div>
+    <h2>Welche Waage?</h2>
+    <p style="margin-bottom:1.2rem">Die App erkennt diese Bluetooth-Waagen von selbst:</p>
+    <ul class="scales">
+      <li><strong>Bluetooth-Küchenwaagen</strong><span>Waagen, die sich per Bluetooth als „SCALE“ melden</span></li>
+      <li><strong>Tuya-Küchenwaagen</strong><span>Waagen für die Smart-Life- bzw. Tuya-App, die App koppelt sie direkt</span></li>
+      <li><strong>SipMaster</strong><span>die Trinkwaage „Sippy“</span></li>
+      <li><strong>Waagen mit Bluetooth-Standard</strong><span>Geräte mit dem offiziellen Bluetooth-Waagenprofil</span></li>
+    </ul>
+    <p>Deine Waage fehlt? Reich sie in der App unter „Feedback“ und „Neue Waage“ ein. Die App nimmt dabei auf, was die Waage sendet, damit wir sie einbauen können.</p>
+  </div>
+  <div>
+    <h2>Häufige Fragen</h2>
+    <div class="faq">
+      <details><summary>Geht es auch ohne Waage?</summary><p>Nein. Die Waage ist der Kern des Spiels: Sie misst, wie viel getrunken wurde, und daraus entscheiden die Spiele.</p></details>
+      <details><summary>Was wird getrunken?</summary><p>Was ihr wollt. Die Spiele zählen Gramm, nicht Prozente, Wasser oder Saft funktionieren genauso.</p></details>
+      <details><summary>Wie genau misst die Waage?</summary><p>Auf etwa 2 Gramm. Für Spiele, die eine genaue Menge verlangen, lassen die meisten deshalb ein kleines Fenster um das Ziel.</p></details>
+      <details><summary>Gibt es die App für das iPhone?</summary><p>Noch nicht. Zuerst kommt Android, eine iPhone-Version folgt später.</p></details>
+      <details><summary>Was kostet die App?</summary><p>Die Test-App ist kostenlos. Was die Version im Play Store kostet, steht hier, sobald sie erscheint.</p></details>
+      <details><summary>Ich habe einen Fehler gefunden.</summary><p>Schreib uns in der App unter „Feedback“, gern mit Bild. Oder per E-Mail an <a href="mailto:app.liquidlimit@gmail.com">app.liquidlimit@gmail.com</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section closing" aria-labelledby="los-titel">
+  <h2 id="los-titel">Na, durstig?</h2>
+  <a class="btn btn-primary" href="https://github.com/JanOlfs/liquid-limit-releases/releases/download/apk-test/liquid-limit-test.apk">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+    Test-App holen
+  </a>
+</section>
+</main>
+
+<footer>
+  <div class="inner">
+    <span>Liquid Limit</span>
+    <nav aria-label="Rechtliches">
+      <a href="impressum/">Impressum</a>
+      <a href="datenschutzerklaerung/">Datenschutz</a>
+      <a href="app/">Zuschauen im Browser</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
